@@ -25,4 +25,3 @@
 - [공공데이터포털](https://www.data.go.kr)
 - [에어코리아 API](http://apiweb.airkorea.or.kr)
 
-**기여자**: ChatGPT, CoPilot
